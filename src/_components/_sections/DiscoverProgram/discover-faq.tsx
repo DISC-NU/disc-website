@@ -130,7 +130,7 @@ export default function DiscoverFAQ() {
                   • Minimum 3, average 5 hours per week on DISC-related meetings
                   and work
                 </li>
-                <li>• Mandatory weekly studio meetings (Mondays 7-8pm)</li>
+                <li>• Mandatory weekly studio meetings (Wednesdays 7-8:30pm)</li>
                 <li>• Required attendance at Winter and Spring Showcases</li>
                 <li>
                   • Regular team meetings and client communication as needed

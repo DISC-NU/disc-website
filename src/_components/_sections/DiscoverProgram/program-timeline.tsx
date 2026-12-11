@@ -10,7 +10,7 @@ export default function ProgramTimeline() {
 
       <p className="text-base text-gray-500 mb-8">
         Studios are <strong>mandatory, in-person, weekly</strong> meetings. They
-        will be held every Monday from 7-8pm in Winter Quarter. The time for
+        will be held every Wednesday from 7-8:30pm in Winter Quarter. The time for
         Studio during Spring Quarter will be announced later.
       </p>
 

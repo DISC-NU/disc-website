@@ -12,7 +12,7 @@ export default function ExpectationsSummary() {
           </div>
           <div className="flex items-start gap-2 text-base">
             <span className="text-xl shrink-0">📍</span>
-            <span>Mandatory weekly studio (Mondays 7-8pm)</span>
+            <span>Mandatory weekly studio (Wednesdays 7-8:30pm)</span>
           </div>
           <div className="flex items-start gap-2 text-base">
             <span className="text-xl shrink-0">🎯</span>
