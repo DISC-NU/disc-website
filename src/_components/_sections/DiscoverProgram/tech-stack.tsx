@@ -1,5 +1,10 @@
 import Link from "next/link";
 import { HeaderWithHighlight } from "@/_components/ui/header-with-highlight";
+import { teamMembers } from "@/utils/constants";
+
+const techLeads = teamMembers.filter(
+  (member) => member.position === "Technical Lead"
+);
 
 export default function TechStack() {
   // const getImagePath = (src: string) => {
@@ -168,26 +173,14 @@ export default function TechStack() {
 
         <p className="text-base leading-relaxed mt-8">
           Our Tech Leads (
-          <Link
-            href="https://www.linkedin.com/in/christian-lee-b429032a9/"
-            className="underline font-bold"
-          >
-            Christian
-          </Link>
-          ,{" "}
-          <Link
-            href="https://www.linkedin.com/in/brock-brown-058216221/"
-            className="underline font-bold"
-          >
-            Brock
-          </Link>
-          ,{" "}
-          <Link
-            href="https://www.linkedin.com/in/shah-vihaan/"
-            className="underline font-bold"
-          >
-            Vihaan
-          </Link>
+          {techLeads.map((lead, i) => (
+            <span key={lead.name}>
+              {i > 0 && ", "}
+              <Link href={lead.social.linkedin} className="underline font-bold">
+                {lead.name.split(" ")[0]}
+              </Link>
+            </span>
+          ))}
           ) are well-versed in all of these technologies and will act as
           mentors/teachers for the entire duration of the program. However, we
           do expect participants to have basic familiarity with one or more of

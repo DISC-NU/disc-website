@@ -5,7 +5,7 @@ interface ProjectCardProps {
   mission: string;
   description: string;
   tech?: string;
-  link: string;
+  link?: string;
   image_url?: string;
 }
 
@@ -31,12 +31,16 @@ export default function ProjectCard({
             />
           </div>
         )}
-        <Link
-          href={link}
-          className="underline text-xl font-semibold text-black"
-        >
-          {title}
-        </Link>
+        {link ? (
+          <Link
+            href={link}
+            className="underline text-xl font-semibold text-black"
+          >
+            {title}
+          </Link>
+        ) : (
+          <p className="text-xl font-semibold text-black">{title}</p>
+        )}
         <div className="space-y-6">
           <div>
             <p className="text-[#40B4B4] font-medium mb-1">Mission</p>
