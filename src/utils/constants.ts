@@ -555,101 +555,91 @@ export const pastExecMembers = [
 
 export const projects = [
   {
-    title: "Trash People - Community Volunteer Opportunity App",
+    title: "611 Collective - Customer Relationship Management Service",
     mission:
-      "Trash People organizes community clean-up events and promotes environmental stewardship through volunteer engagement in Evanston.",
+      "611 Collective is a one-stop shop in Evanston offering pantry staples, fresh food, household essentials, and like-new clothing and goods, all 100% donated and curated to feel like a store.",
     description:
-      "Create a web application to centralize volunteer opportunities year-round and during special events like volunteer fairs. \
-      For events, the app features an interactive map or grid of booths, searchable organization directory, and bookmarking capabilities. \
-      The platform maintains a general database of volunteer opportunities throughout the year for the broader Evanston community.",
+      "Replace scattered spreadsheets, Calendly sign-ups, and paper forms with a single CRM-like platform. Staff can track financial \
+      donations and statistics on shoppers, volunteers, and items given away, with different access levels for different user groups. \
+      The platform manages email templates and groups so the team can send newsletters and announcements to donors, shoppers, and \
+      volunteers, and links everyone to waivers and other required forms.",
     tech: "N/A",
-    link: "https://www.trashpeople.org",
-    image_url:
-      "../trashpeople.png",
+    link: "https://www.our611.org/",
+    image_url: "/611-collective.png",
   },
   {
-    title: "Reparations Stakeholders Authority of Evanston - Community Crowdsourcing Platform",
+    title: "New Trier Township - Grant Tracking Database",
     mission:
-      "Reparations Stakeholders Authority of Evanston works towards driving transformative change through community engagement, funding initiatives, and support programs aimed at reinforcing Evanston's local reparations efforts",
+      "New Trier Township governs the social safety networks for Wilmette, Winnetka, and parts of Glenview, awarding about $1.8 million in grants each year to partner agencies.",
     description:
-      "Create a full-stack web application that allows Evanston residents to submit ideas and proposals \
-      for reparations initiatives. Users can tag submissions with pre-set categories (e.g., Housing, Museum, Education). \
-      The platform includes an admin dashboard that displays trending categories, total submissions, filters, \
-      and sentiment analysis with high-level keywords. Optional login functionality for RSAE staff to manage and \
-      review community ideas.",
+      "Replace a paper and email-based process with a centralized web platform where the Township's partner agencies log in to apply for \
+      funding once per fiscal year and report their impact every quarter. Agencies enter metrics like residents served at free or reduced \
+      rates, units of service, cost per unit of service, and waitlist size, with deadlines set by Township staff. A staff dashboard \
+      compares impact across life stages, disability, and mental health programs to help guide funding decisions.",
     tech: "N/A",
-    link: "https://rsaevanston.org/",
-    image_url:
-      "../rsae_logo.png",
+    link: "https://www.newtriertownship.com/",
+    image_url: "/new-trier-township.png",
   },
   {
-    title: "Reparations Stakeholders Authority of Evanston - Funds and Donation Dashboard",
+    title: "You B4 Me - Donor Management System",
     mission:
-      "Reparations Stakeholders Authority of Evanston works towards driving transformative change through community engagement, funding initiatives, and support programs aimed at reinforcing Evanston's local reparations efforts",
+      "You B4 Me provides meals, groceries, clothing, and hygiene essentials to underserved individuals and families.",
     description:
-      "Replace manual spreadsheet tracking with an internal donation tracking system where staff can add and \
-      edit donation entries (source, amount, earmarking, date). The platform features dynamic visualizations \
-      including total funds, breakdown by category, and month-to-month changes. Staff can export datasets as CSV \
-      for reporting purposes.",
+      "Replace manual donor spreadsheets with an automated donor management system that tracks individual donors and corporate sponsors, \
+      what they gave, and how to reach them. The platform sends donation thank-you emails and receipts automatically, handles corporate \
+      sponsorship inquiries and volunteer registration, and makes it easy to send event announcements and newsletters to supporters.",
     tech: "N/A",
-    link: "https://rsaevanston.org/",
-    image_url:
-      "../rsae_logo.png",
+    link: "https://www.youb4me.org/",
+    image_url: "/youb4me.png",
   },
   {
-    title: "C&W Market Foundation - Donor Management System",
+    title: "Jens Jensen Garden - Garden Content Management System",
     mission:
-      "To enrich the Evanston community by providing essential grocery access to those facing food insecurity and fostering career skills in the food and culinary industry.",
+      "Located at the Harley Clarke Mansion, a historical house and community hub in Evanston, Jens Jensen Garden is a garden focused on education about landscaping and native plants.",
     description:
-      "Replace scattered spreadsheets and manual donor tracking with a centralized donor management platform. \
-      The system includes a donor database with CRUD operations, a donation dashboard with charts showing total \
-      donations, monthly trends, and top donors, plus easy access to tax paperwork and receipts. The platform \
-      supports importing CSV files from Stripe, Square, and Boomerang.",
+      "Build a content management system that powers a self-guided interpretive experience of the garden. Staff can create and edit pages \
+      with botanical and historical information, assign each page to a location in the garden, and maintain a living list of the species \
+      currently growing there. Stretch goals include QR codes placed around the garden that open each location's page, and plant \
+      identification from a phone's camera through an API like iNaturalist.",
     tech: "N/A",
-    link: "https://www.cwmarketfoundation.org/",
-    image_url:
-      "../c&w.png",
+    link: "https://www.jensengardens.org/",
+    image_url: "/jens-jensen-garden.png",
   },
   {
-    title: "C&W Market Foundation - Volunteer Scheduling Portal",
+    title: "Evanston Made - Artist Directory Website",
     mission:
-      "To enrich the Evanston community by providing essential grocery access to those facing food insecurity and fostering career skills in the food and culinary industry.",
+      "Evanston Made is a non-profit supporting local artists in Evanston. They help sell and advertise their work and maintain profiles for the different artists so that they can be discovered.",
     description:
-      "Replace manual email coordination with a web-based volunteer management system. Volunteers can create accounts, \
-      view available shifts, and sign up on a first-come, first-served basis with automatic hours tracking. Admins can \
-      send announcements that trigger automatic email notifications. The platform includes a calendar view of shifts, a \
-      volunteer dashboard showing total hours and upcoming shifts, and automated confirmation and reminder emails.",
+      "Build a mobile-friendly artist directory where Evanston residents can browse local artists by name or medium and find where to \
+      buy their work, including by location. Member artists can create and update their own profiles to increase their visibility, \
+      while all sales continue through Evanston Made's existing platforms. They would especially like a designer focused on the project's UI!",
     tech: "N/A",
-    link: "https://www.cwmarketfoundation.org/",
-    image_url:
-      "../c&w.png",
+    link: "https://evanstonmade.org/",
+    image_url: "/evanston-made.png",
   },
   {
-    title: "Juleya Woodson - Youth and Community Learner Progress Tracker App",
+    title: "Edible Evanston - Donor Management System",
     mission:
-      "To support youth, adult learners, and community members by providing a centralized platform that tracks progress, strengthens program outcomes, and streamlines communication across education and workforce initiatives.",
+      "Edible Evanston is a volunteer-run organization that supports people growing and sharing local food, from backyard gardens to fruit trees.",
     description:
-      "Build a full-stack application that replaces scattered spreadsheets and multiple tools with a unified system for \
-      application intake, data tracking, and participant progress monitoring. Features include a customizable intake form \
-      that feeds directly into a secure database, editable fields for demographics and follow-ups, and a snapshot dashboard \
-      that highlights key metrics. The system is designed for youth programs, community organizations, and workforce development initiatives. ",
+      "Replace spreadsheets and hard-to-sort exports with a donor and membership management system. Staff can sort and filter members \
+      and donors, see which activities each person is interested in, and invite them to volunteer for those activities. The platform \
+      also manages emails and receipts, including automatic receipts for donations toward specific items like trees, signs, and classes.",
     tech: "N/A",
-    link: "https://www.facebook.com/Ihopetheyunderstand/",
-    image_url:
-      "../juleyawoodson.jpg",
+    link: "https://edibleevanston.org/",
+    image_url: "/edible-evanston.png",
   },
   {
-    title: "YWCA - Email Scheduling Dashboard",
+    title: "Avery's Helpful Hair Kits - Inventory Tracking System",
     mission:
-      "YWCA is dedicated to eliminating racism, empowering women and promoting peace, justice, freedom and dignity for all.",
+      "Avery's Helpful Hair Kits provides specialized haircare kits for children in foster care who have highly-textured curly hair, assembled by volunteers at kit assembly parties.",
     description:
-      "Build a full-stack application that streamlines the mass emailing process. Features include creating email templates, \
-      choosing target audiences, and recording email engagement. This platform also includes a dashboard that shows an at-glance \
-      view of upcoming scheduled emails with quick actions to modify or cancel them.",
+      "Replace inventory notes kept on a phone with a barcode-based tracking system. Volunteers scan product boxes to update inventory \
+      automatically, and the system calculates how many hair kits can be assembled at a given time and what more needs to be ordered. \
+      The organization has distributed 1,200 kits in three years, and this tool will help them plan assembly events as they grow.",
     tech: "N/A",
-    link: "https://www.ywca.org",
-    image_url:
-      "../ywca.png",
+    link: "https://www.averyshelpfulhairkits.com/",
+    image_url: "/averys.png",
   },
 ];
 
